@@ -2,3 +2,6 @@ title: G-Cosmos Devlog
 description: Build log of a local-first harness OS — published as it happens.
 theme: minima
 permalink: /:year/:month/:title/
+
+url: "https://onlygian.github.io"
+baseurl: "/g-cosmos-devlog"
